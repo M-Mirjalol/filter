@@ -7,6 +7,7 @@ import jahon from "./assets/jahongir.jpg";
 import rozimat from "./assets/rozimat.jpg";
 import mirjalol from "./assets/mirjalol.jpg";
 import xafiz from "./assets/xafiz.webp"
+import aziz from "./assets/aziz.jpg"
 import "./App.css";
 
 function App() {
@@ -21,7 +22,7 @@ function App() {
     { id: 8, name: "Xafiz", age: 23, image: xafiz, job: "Frontend Developer", city: "Samarqand", isOnline: true, createdAt: new Date().toISOString() },
     { id: 9, name: "Jahongir", age: 15, image: jahon, job: "Frontend Developer", city: "Yangiyol", isOnline: false, createdAt: new Date().toISOString() },
     { id: 10, name: "Rozimat", age: 19, image: rozimat, job: "Frontend Developer", city: "Toshkent", isOnline: true, createdAt: new Date().toISOString() },
-    { id: 11, name: "Azizbek", age: 16, image: null, job: "Frontend Developer", city: "Toshkent", isOnline: true, createdAt: new Date().toISOString() },
+    { id: 11, name: "Azizbek", age: 16, image: aziz, job: "Frontend Developer", city: "Toshkent", isOnline: true, createdAt: new Date().toISOString() },
   ]);
 
   const [search, setSearch] = useState("");
