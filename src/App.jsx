@@ -5,7 +5,8 @@ import komila from "./assets/komila.jpg";
 import abu from "./assets/abdurahmon.jpg";
 import jahon from "./assets/jahongir.jpg";
 import rozimat from "./assets/rozimat.jpg";
-import mirjalol from "./assets/mirjalol.jpg"
+import mirjalol from "./assets/mirjalol.jpg";
+import xafiz from "./assets/xafiz.webp"
 import "./App.css";
 
 function App() {
@@ -17,7 +18,7 @@ function App() {
     { id: 5, name: "Mirjalol", age: 16, image: mirjalol, job: "Frontend Developer", city: "Parkent", isOnline: false, createdAt: new Date().toISOString() },
     { id: 6, name: "Nurdavlat", age: 22, image: null, job: "Frontend Developer", city: "Toshkent", isOnline: false, createdAt: new Date().toISOString() },
     { id: 7, name: "Shahzod", age: 23, image: null, job: "Frontend Developer", city: "Qoraqalpog'iston", isOnline: true, createdAt: new Date().toISOString() },
-    { id: 8, name: "Xafiz", age: 23, image: null, job: "Frontend Developer", city: "Samarqand", isOnline: true, createdAt: new Date().toISOString() },
+    { id: 8, name: "Xafiz", age: 23, image: xafiz, job: "Frontend Developer", city: "Samarqand", isOnline: true, createdAt: new Date().toISOString() },
     { id: 9, name: "Jahongir", age: 15, image: jahon, job: "Frontend Developer", city: "Yangiyol", isOnline: false, createdAt: new Date().toISOString() },
     { id: 10, name: "Rozimat", age: 19, image: rozimat, job: "Frontend Developer", city: "Toshkent", isOnline: true, createdAt: new Date().toISOString() },
     { id: 11, name: "Azizbek", age: 16, image: null, job: "Frontend Developer", city: "Toshkent", isOnline: true, createdAt: new Date().toISOString() },
